@@ -1,0 +1,243 @@
+/* BODY */
+body {
+    background-image: url("images/brokenTree.jpg");
+    filter: greyscale();
+    color: black;
+    padding: 0% 5%;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+}
+
+.description {
+    background-color: #c0c0c090;
+    color: white;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+h1 {
+    color: whitesmoke;
+    margin: 3;
+}
+
+.show-all {
+    padding: 10px;
+    background-color: #c0c0c080;
+    border-radius: 10px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    row-gap: 50px;
+    top: 0;
+    position: sticky;
+}
+
+h2 {
+    color: rgb(235, 176, 27);
+}
+
+#advanced-search {
+    background-color: seagreen;
+    color: rgb(199, 230, 199);
+    border-radius: 10px;
+    padding: 10px;
+    text-align: left;
+}
+
+/* links */
+a {
+    color: goldenrod;
+    padding: 2px;
+    background-color: darkseagreen;
+    border-radius: 3px 10px 3px;
+}
+
+.flex-container a {
+    background-color: #ffffff00;
+    font-size: xx-large;
+    line-height: 0.5;
+}
+
+/* links when hover */
+a:hover {
+    background-color: #ffffff00;
+    color: gold;
+}
+
+button {
+    background-color: goldenrod;
+}
+
+button:hover {
+    background-color: gold;
+    color: black;
+}
+
+#ad-search {
+    display: none;
+}
+
+/* sections only show article + example article pages when the requisite links are pressed. no i dont apparently understand how this is working but it _is_ working. . . */
+/* section:target::before {
+    display: block;
+}
+
+section:target {
+    display: none;
+} */
+
+/* PAGE HEADER CSS */
+.index-header {
+    background-color: darkgray;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.nav-header {
+    padding: 20px;
+    background-color: #640101;
+    border-radius: 10px;
+    display: grid;
+    height: 5%;
+    text-align: center;
+    row-gap: 10px;
+    grid-template-columns: 1fr 1fr 1fr 1fr 4fr;
+    top: 0;
+    position: sticky;
+}
+
+.nav-item,
+.nav-item-vis {
+    background-color: #A14943;
+    border-radius: 2px 15px 2px;
+    row-gap: 10%;
+    padding: 10px;
+    text-align: center;
+    display: inline-block;
+}
+
+/* ARTICLE LIST CSS */
+.flex-container {
+    background: #A14943;
+    justify-content: space-evenly;
+    padding: 10px;
+    border: 10px;
+    flex-wrap: wrap;
+    display: flex;
+    height: 20%;
+    border-radius: 20px;
+    border-color: seagreen;
+}
+
+.flex-item {
+    height: 175px;
+    padding: 10px;
+    width: 200px;
+    text-align: center;
+    border-radius: 5px 30px 5px;
+    background-color: #640101;
+    flex: 1 1 1 1px;
+    box-sizing: border-box;
+}
+
+.flex-item-1 {
+    width: 90%;
+}
+
+.article-title {
+    padding: 3px;
+    background-color: grey;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+#art-gallery {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 10px;
+}
+
+#visual-container {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+button.visual-element {
+    width: 20%;
+    background-color: #640101;
+    color: white;
+    height: 50px;
+}
+
+#map-grid,
+#photo-grid {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.map-list {
+    padding: 10px;
+    background-color: #2e8b5780;
+    border-radius: 10px;
+    text-align: center;
+    width: 210px;
+}
+
+.photo-list {
+    padding: 10px;
+    background-color: #2e8b5780;
+    border-radius: 10px;
+    text-align: center;
+}
+
+#searched-gallery {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 10px;
+}
+
+.article-list {
+    padding: 10px;
+    background-color: #2e8b5780;
+    border-radius: 10px;
+}
+
+.article-list p {
+    display: none;
+}
+
+/* when hovering over an article entry - display description */
+.article-list:hover+.article-list p {
+    display: block;
+}
+
+.article-list h4 {
+    color: white;
+    margin: 0;
+    display: inline;
+}
+
+/* SINGLE ARTICLE DISPLAY PAGE */
+#single-article {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    background-color: ivory;
+    gap: 10px;
+}
+
+.select-art {
+    color: white;
+    background-color: yellow;
+}
+
+/* FOOTER */
+.footer {
+    background-color: #640101;
+    padding: 10px;
+    border-radius: 10px;
+    position: sticky;
+    bottom: 0;
+}
